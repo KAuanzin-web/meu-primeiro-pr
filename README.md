@@ -4,7 +4,7 @@ Este é um repositório de prática para aprender o fluxo de Pull Requests no Gi
 
 ## Sobre
 
-Este projeto foi criado para praticar contribuiçoes via Git e GitHub.
+Este projeto foi criado para praticar contribuições via Git e GitHub.
 
 ## Como contribuir
 
